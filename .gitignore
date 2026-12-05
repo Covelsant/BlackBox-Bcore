@@ -1,0 +1,31 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+.kotlin/
+captures/
+
+# 本机配置（不要提交）
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 安装包与签名
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+
+# Native 构建中间产物
+obj/
+.cxx/
+.externalNativeBuild/
+
+# 其他
+*.log
+*.hprof
+.DS_Store
+Thumbs.db

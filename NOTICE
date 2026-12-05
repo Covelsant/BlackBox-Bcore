@@ -1,0 +1,19 @@
+bcore — Android app virtualization sandbox
+==========================================
+
+This repository is a modified fork of NewBlackBox (Bcore):
+
+    https://github.com/ALEX5402/NewBlackbox
+
+It also contains or derives from the following projects:
+
+    BlackBox    — https://github.com/niunaijun/BlackBox
+    VirtualApp  — https://github.com/asLody/VirtualApp
+
+The prebuilt binaries under `VantaCore/libs/` and `Bcore/libs/` are
+redistributed as provided by the upstream NewBlackBox project.
+
+Copyright and license notices of the upstream projects and of all
+third-party dependencies remain with their respective authors.
+See the LICENSE file (Apache License 2.0, as shipped by the upstream
+project) for the license text applying to this repository.
